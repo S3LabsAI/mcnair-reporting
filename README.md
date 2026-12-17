@@ -16,6 +16,7 @@ Static client reporting site. No build step.
 | Campaign Overview | `reports/campaign-overview-2026-12-17.html` | Oct 19 to Dec 17, 2026 |
 | Auto Campaign | `reports/auto-campaign-2026-12-17.html` | Oct 19 to Dec 17, 2026 |
 | Home Campaign | `reports/home-campaign-2026-12-17.html` | Oct 19 to Dec 17, 2026 |
+| Geographic Performance | `reports/geographic-performance-2026-12-17.html` | Oct 19 to Dec 17, 2026 |
 | Inbound Call Performance | `reports/inbound-call-performance-2026-12-17.html` | Through Dec 17, 2026 |
 
 ## Deploy
