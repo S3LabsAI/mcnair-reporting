@@ -80,18 +80,23 @@ h1{font-family:'Sora',system-ui,sans-serif;font-size:40px;font-weight:800;color:
 .meta b{color:var(--ink);font-weight:600;}
 h2{font-family:'Sora',system-ui,sans-serif;font-size:20px;font-weight:800;color:var(--ink);letter-spacing:-.3px;margin:56px 0 4px;}
 .sub{font-size:14px;color:var(--ink-muted);margin-bottom:20px;}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;}
+.card.wide{grid-column:1 / -1;}
+.mrow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px;}
+.mt{display:flex;flex-direction:column;gap:2px;padding:12px 14px;border:1px solid var(--border-subtle);border-radius:10px;background:var(--surface-raised);}
+.mv{font-family:'Sora',system-ui,sans-serif;font-size:22px;font-weight:700;color:var(--ink);letter-spacing:-.3px;line-height:1.15;}
+.ml{font-size:12px;color:var(--ink-muted);line-height:1.35;}
 .card{display:flex;flex-direction:column;gap:8px;text-decoration:none;border:1px solid var(--border-subtle);border-radius:12px;padding:22px;background:var(--surface);box-shadow:var(--shadow-card);transition:border-color .15s,box-shadow .15s,transform .15s;}
 .card:hover{border-color:var(--brand-border);box-shadow:var(--glow-brand);transform:translateY(-2px);}
 .card:focus-visible{outline:2px solid var(--brand-text);outline-offset:2px;}
 .tg{align-self:flex-start;font-size:12px;font-weight:500;padding:3px 10px;border-radius:9999px;background:var(--brand-tint-strong);color:var(--brand-text);border:1px solid var(--brand-border);}
 .ct{font-family:'Sora',system-ui,sans-serif;font-size:17px;font-weight:700;color:var(--ink);margin-top:6px;}
 .cd{font-size:14px;color:var(--ink-soft);line-height:1.55;flex:1;}
+.go{margin-top:10px !important;}
 .go{font-size:13px;font-weight:600;color:var(--brand-text);margin-top:6px;}
 .setup .tg{background:var(--surface-raised);color:var(--ink-soft);border-color:var(--border-subtle);}
 .foot{margin-top:64px;padding-top:20px;border-top:1px solid var(--border-subtle);font-size:12px;color:var(--ink-muted);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;}
-@media (max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
-@media (max-width:600px){.grid{grid-template-columns:minmax(0,1fr);} h1{font-size:30px;} .wrap{padding:40px 16px 56px;}}
+@media (max-width:700px){.grid{grid-template-columns:minmax(0,1fr);} h1{font-size:30px;} .wrap{padding:40px 16px 56px;}}
 /* ---------- Theme toggle (shared across reports) ---------- */
 :root[data-theme="light"]{color-scheme:light;} :root[data-theme="dark"]{color-scheme:dark;}
 .theme-toggle{position:fixed;top:16px;right:16px;z-index:1000;width:40px;height:40px;border-radius:9999px;display:flex;align-items:center;justify-content:center;cursor:pointer;
@@ -119,11 +124,11 @@ h2{font-family:'Sora',system-ui,sans-serif;font-size:20px;font-weight:800;color:
     <h2>Campaign Performance</h2>
     <div class="sub">Last 60 days: Oct 19 to Dec 17, 2026 · Live Nov 17 to Dec 10</div>
     <div class="grid">
-      <a class="card" href="reports/campaign-overview-2026-12-17.html"><span class="tg">Overview</span><span class="ct">Campaign Overview</span><span class="cd">Auto and Home together: leads, contact and quote rates, funnel, and leads by hour in Eastern Time.</span><span class="go">Open report &rarr;</span></a>
-      <a class="card" href="reports/auto-campaign-2026-12-17.html"><span class="tg">Auto</span><span class="ct">Auto Campaign</span><span class="cd">Auto results by source type, with the conversion funnel.</span><span class="go">Open report &rarr;</span></a>
-      <a class="card" href="reports/home-campaign-2026-12-17.html"><span class="tg">Home</span><span class="ct">Home Campaign</span><span class="cd">Home results by state, with the conversion funnel.</span><span class="go">Open report &rarr;</span></a>
-      <a class="card" href="reports/geographic-performance-2026-12-17.html"><span class="tg">Geography</span><span class="ct">Geographic Performance</span><span class="cd">Leads, contacts, and quotes by state, region, and county.</span><span class="go">Open report &rarr;</span></a>
-      <a class="card" href="reports/inbound-call-performance-2026-12-17.html"><span class="tg">Calls</span><span class="ct">Inbound Call Performance</span><span class="cd">Answer rate, call outcomes, and examples at 60% and 80% answered.</span><span class="go">Open report &rarr;</span></a>
+      <a class="card wide" href="reports/campaign-overview-2026-12-17.html"><span class="tg">Overview</span><span class="ct">Campaign Overview</span><span class="cd">Auto and Home together: leads, contact and quote rates, funnel, and leads by hour in Eastern Time.</span><span class="mrow"><span class="mt"><span class="mv">102</span><span class="ml">Leads</span></span><span class="mt"><span class="mv">27%</span><span class="ml">Contact rate</span></span><span class="mt"><span class="mv">14%</span><span class="ml">Quote rate</span></span></span><span class="go">Open report &rarr;</span></a>
+      <a class="card" href="reports/auto-campaign-2026-12-17.html"><span class="tg">Auto</span><span class="ct">Auto Campaign</span><span class="cd">Auto results by source type, with the conversion funnel.</span><span class="mrow"><span class="mt"><span class="mv">41</span><span class="ml">Leads</span></span><span class="mt"><span class="mv">41%</span><span class="ml">Contact rate</span></span><span class="mt"><span class="mv">24%</span><span class="ml">Quote rate</span></span></span><span class="go">Open report &rarr;</span></a>
+      <a class="card" href="reports/home-campaign-2026-12-17.html"><span class="tg">Home</span><span class="ct">Home Campaign</span><span class="cd">Home results by state, with the conversion funnel.</span><span class="mrow"><span class="mt"><span class="mv">61</span><span class="ml">Leads</span></span><span class="mt"><span class="mv">18%</span><span class="ml">Contact rate</span></span><span class="mt"><span class="mv">7%</span><span class="ml">Quote rate</span></span></span><span class="go">Open report &rarr;</span></a>
+      <a class="card" href="reports/geographic-performance-2026-12-17.html"><span class="tg">Geography</span><span class="ct">Geographic Performance</span><span class="cd">Leads, contacts, and quotes by state, region, and county.</span><span class="mrow"><span class="mt"><span class="mv">102</span><span class="ml">Leads</span></span><span class="mt"><span class="mv">27%</span><span class="ml">Contact rate</span></span><span class="mt"><span class="mv">14%</span><span class="ml">Quote rate</span></span></span><span class="go">Open report &rarr;</span></a>
+      <a class="card" href="reports/inbound-call-performance-2026-12-17.html"><span class="tg">Calls</span><span class="ct">Inbound Call Performance</span><span class="cd">Answer rate, call outcomes, and examples at 60% and 80% answered.</span><span class="mrow"><span class="mt"><span class="mv">13</span><span class="ml">Calls</span></span><span class="mt"><span class="mv">31%</span><span class="ml">Answer rate</span></span><span class="mt"><span class="mv">50%</span><span class="ml">Quote rate (answered)</span></span></span><span class="go">Open report &rarr;</span></a>
     </div>
 
     <div class="foot"><span>GOAL Performance Marketing</span><span>All conversion metrics calculated based on Leads, not Clicks.</span></div>
